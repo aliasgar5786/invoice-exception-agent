@@ -1,0 +1,26 @@
+Westbrook Industrial
+840 Corrigan Way
+Federal Tax ID 70-2044906
+
+STATEMENT / INVOICE
+
+Customer: Harborline Logistics
+Statement date: 03 NOV 2026
+Reference: SUM-9221
+Purchase Order: PO-24012
+
++------------------------------+-------+------------+-------------+
+| Item                         |  Qty  | Unit $     | Line $      |
++------------------------------+-------+------------+-------------+
+| Air filter, heavy duty       |     8 |      31.75 |      254.00 |
+| Coolant, 1 gal               |     8 |      14.20 |      113.60 |
+| Tire 295/75R22.5             |    29 |     389.00 |   11,281.00 |
+| Mirror arm, left             |    24 |      64.00 |    1,536.00 |
++------------------------------+-------+------------+-------------+
+| Merchandise subtotal                             |   13,184.60 |
+| Tax                                              |      824.04 |
+| Amount due                                       |   14,008.64 |
++--------------------------------------------------+-------------+
+
+Aging: Current $14,008.64   31-60: 0.00   61-90: 0.00
+Remit to account ending 3262. Questions: 555-0140

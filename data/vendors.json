@@ -1,0 +1,142 @@
+{
+ "V100": {
+  "vendor_id": "V100",
+  "name": "Atlas Fleet Parts",
+  "tax_id": "91-2867825",
+  "bank_account": "****1409",
+  "terms_days": 60
+ },
+ "V101": {
+  "vendor_id": "V101",
+  "name": "Bayview Truck Supply",
+  "tax_id": "45-5108603",
+  "bank_account": "****4657",
+  "terms_days": 30
+ },
+ "V102": {
+  "vendor_id": "V102",
+  "name": "Cobalt Hydraulics",
+  "tax_id": "23-2458591",
+  "bank_account": "****7912",
+  "terms_days": 30
+ },
+ "V103": {
+  "vendor_id": "V103",
+  "name": "Delmar Tire Co",
+  "tax_id": "13-2571945",
+  "bank_account": "****4582",
+  "terms_days": 30
+ },
+ "V104": {
+  "vendor_id": "V104",
+  "name": "Eastgate Electrical",
+  "tax_id": "74-1445199",
+  "bank_account": "****4257",
+  "terms_days": 60
+ },
+ "V105": {
+  "vendor_id": "V105",
+  "name": "Fairway Filters",
+  "tax_id": "93-8038374",
+  "bank_account": "****4611",
+  "terms_days": 45
+ },
+ "V106": {
+  "vendor_id": "V106",
+  "name": "Granite Brake Works",
+  "tax_id": "85-5667265",
+  "bank_account": "****1106",
+  "terms_days": 30
+ },
+ "V107": {
+  "vendor_id": "V107",
+  "name": "Harbor Lights LLC",
+  "tax_id": "99-8090293",
+  "bank_account": "****6574",
+  "terms_days": 45
+ },
+ "V108": {
+  "vendor_id": "V108",
+  "name": "Ironbridge Batteries",
+  "tax_id": "29-4612365",
+  "bank_account": "****6514",
+  "terms_days": 30
+ },
+ "V109": {
+  "vendor_id": "V109",
+  "name": "Juniper Fluids",
+  "tax_id": "21-7374122",
+  "bank_account": "****2584",
+  "terms_days": 45
+ },
+ "V110": {
+  "vendor_id": "V110",
+  "name": "Keystone Seals",
+  "tax_id": "54-5437923",
+  "bank_account": "****1711",
+  "terms_days": 60
+ },
+ "V111": {
+  "vendor_id": "V111",
+  "name": "Lakeshore Mirrors",
+  "tax_id": "68-9996414",
+  "bank_account": "****3045",
+  "terms_days": 45
+ },
+ "V112": {
+  "vendor_id": "V112",
+  "name": "Meridian Auto Glass",
+  "tax_id": "20-5918715",
+  "bank_account": "****6925",
+  "terms_days": 60
+ },
+ "V113": {
+  "vendor_id": "V113",
+  "name": "Northfield Parts",
+  "tax_id": "34-2166941",
+  "bank_account": "****1750",
+  "terms_days": 60
+ },
+ "V114": {
+  "vendor_id": "V114",
+  "name": "Oakridge Wipers",
+  "tax_id": "39-5855124",
+  "bank_account": "****2307",
+  "terms_days": 30
+ },
+ "V115": {
+  "vendor_id": "V115",
+  "name": "Pioneer Alternators",
+  "tax_id": "22-7377459",
+  "bank_account": "****5554",
+  "terms_days": 45
+ },
+ "V116": {
+  "vendor_id": "V116",
+  "name": "Quarry Road Supply",
+  "tax_id": "91-7120868",
+  "bank_account": "****3664",
+  "terms_days": 45
+ },
+ "V117": {
+  "vendor_id": "V117",
+  "name": "Redwood Fasteners",
+  "tax_id": "55-4514944",
+  "bank_account": "****5374",
+  "terms_days": 60
+ },
+ "V118": {
+  "vendor_id": "V118",
+  "name": "Summit Coolants",
+  "tax_id": "97-2197935",
+  "bank_account": "****3803",
+  "terms_days": 60
+ },
+ "V119": {
+  "vendor_id": "V119",
+  "name": "Tidewater Hoses",
+  "tax_id": "41-3741438",
+  "bank_account": "****8573",
+  "terms_days": 45
+ }
+}

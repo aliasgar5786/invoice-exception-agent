@@ -1,0 +1,24 @@
+Cobalt Hydraulics
+285 Vantress St
+Federal Tax ID 23-2458591
+
+STATEMENT / INVOICE
+
+Customer: Harborline Logistics
+Statement date: 20 OCT 2026
+Reference: COB-4648
+Purchase Order: PO-24062
+
++------------------------------+-------+------------+-------------+
+| Item                         |  Qty  | Unit $     | Line $      |
++------------------------------+-------+------------+-------------+
+| Mirror arm, left             |    35 |      64.00 |    2,240.00 |
+| Tire 295/75R22.5             |    37 |     389.00 |   14,393.00 |
++------------------------------+-------+------------+-------------+
+| Merchandise subtotal                             |   16,633.00 |
+| Tax                                              |    1,039.56 |
+| Amount due                                       |   17,672.56 |
++--------------------------------------------------+-------------+
+
+Aging: Current $17,672.56   31-60: 0.00   61-90: 0.00
+Remit to account ending 7912. Questions: 555-0135

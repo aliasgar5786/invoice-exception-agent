@@ -1,0 +1,33 @@
+From: Dana Okafor <dokafor@harborline.example>
+Sent: Nov 22 2026 4:12 PM
+To: ap-invoices@harborline.example
+Subject: FW: RE: Invoice ATL-9899
+
+Forwarding for processing. Receiving confirmed the goods against PO-24050. OK to pay.
+
+Dana
+
+-----Original Message-----
+From: Billing <billing@atlasfleetparts.example>
+To: Dana Okafor <dokafor@harborline.example>
+Subject: RE: Invoice ATL-9899
+
+Hi Dana, yes the tax was applied at the standard rate. Full detail repeated below.
+
+> On Nov 22 2026, Dana Okafor wrote:
+> Can you confirm the tax on this one before I send it to AP?
+>
+>> ---- invoice detail ----
+>> Atlas Fleet Parts
+>> EIN 91-2867825
+>> Inv No. ATL-9899   dated Nov 22 2026
+>> Your PO: PO-24050
+>>
+>> 34 x Battery, group 31 @ 176.00 = 5,984.00
+>>
+>> Subtotal 5,984.00
+>> Tax      374.00
+>> Total    6,358.00 USD
+>>
+>> Pay by ACH to acct ending 1409.
+>> Atlas Fleet Parts | 555-0112

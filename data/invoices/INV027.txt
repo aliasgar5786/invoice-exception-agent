@@ -1,0 +1,16 @@
+From: billing@redwood.example
+Subject: invoice RED-8311
+
+Hi Harborline AP team,
+
+Please find our invoice RED-8311 dated November 09, 2026 below. This is against our PO PO-24129.
+
+  29 x Hydraulic hose 3/4in @ $22.50
+  3 x Tire 295/75R22.5 @ $389.00
+  31 x Brake pad set @ $84.00
+
+That comes to $4,423.50 before tax, $276.47 sales tax, so $4,699.97 total due.
+Please pay to account ****4515 as usual. Our EIN is 55-4514944.
+
+Thanks,
+Redwood Fasteners billing

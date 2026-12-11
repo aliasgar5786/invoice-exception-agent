@@ -1,0 +1,14 @@
+From: billing@redwood.example
+Subject: invoice RED-8933
+
+Hi Harborline AP team,
+
+Please find our invoice RED-8933 dated October 30, 2026 below. This is against our PO PO-24080.
+
+  7 x Coolant, 1 gal @ $14.20
+
+That comes to $99.40 before tax, $6.21 sales tax, so $105.61 total due.
+Please pay to account ****5374 as usual. Our EIN is 55-4514944.
+
+Thanks,
+Redwood Fasteners billing

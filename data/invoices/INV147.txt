@@ -1,0 +1,14 @@
+From: billing@juniper.example
+Subject: invoice JUN-2946
+
+Hi Harborline AP team,
+
+Please find our invoice JUN-2946 dated November 14, 2026 below. This is against our PO PO-24070.
+
+  9 x Air filter, heavy duty @ $31.75
+
+That comes to $285.75 before tax, $17.86 sales tax, so $303.61 total due.
+Please pay to account ****2584 as usual. Our EIN is 21-7374122.
+
+Thanks,
+Juniper Fluids billing

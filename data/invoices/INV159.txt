@@ -1,0 +1,16 @@
+From: billing@pioneer.example
+Subject: invoice PIO-7806
+
+Hi Harborline AP team,
+
+Please find our invoice PIO-7806 dated October 04, 2026 below. This is against our PO PO-24127.
+
+  40 x Brake pad set @ $84.00
+  11 x Air filter, heavy duty @ $31.75
+  2 x Tire 295/75R22.5 @ $389.00
+
+That comes to $4,487.25 before tax, $280.45 sales tax, so $4,767.70 total due.
+Please pay to account ****5554 as usual. Our EIN is 22-7377459.
+
+Thanks,
+Pioneer Alternators billing

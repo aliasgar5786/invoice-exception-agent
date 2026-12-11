@@ -1,0 +1,28 @@
+From: Priya Lund <priya@northfieldparts.example>
+To: Harborline AP <ap@harborline.example>
+Date: November 23, 2026
+Subject: Re: missing invoice?
+
+Hello,
+
+Apologies, looks like the original bounced. Here is invoice NOR-1907 again, issued November 23, 2026.
+
+Customer PO PO-24048
+Items:
+  - Coolant, 1 gal, qty 19, $14.20 each
+  - Air filter, heavy duty, qty 29, $31.75 each
+
+Subtotal: $1,190.55
+Tax: $74.41
+Invoice total: $1,264.96
+
+Our Federal Tax ID is 34-2166941. Please remit by ACH to the account ending 1750.
+
+Kind regards,
+Priya Lund
+Accounts Receivable, Northfield Parts
+555-0154
+
+On Nov 23 2026, Harborline AP <ap@harborline.example> wrote:
+> Hi, we have a receiving record from you but no invoice on file. Can you resend?
+> Thanks, Harborline Logistics AP

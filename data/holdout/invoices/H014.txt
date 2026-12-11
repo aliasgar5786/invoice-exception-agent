@@ -1,0 +1,13 @@
+[Text message forwarded to ap@harborline.example]
+From: 555-0198 (Summit Coolants)
+
+Inv SUM-8849 10/13/26
+PO PO-24003
+Alternator 24V x33 @412.00
+Air filter, heavy duty x7 @31.75
+LED headlamp assembly x5 @139.00
+Wheel seal kit x9 @57.30
+sub 15028.95 tax 939.31 TOTAL 15968.26
+EIN 97-2197935
+pay to acct ending 4505
+thanks!

@@ -1,0 +1,20 @@
+=== SUPPLIER PORTAL EXPORT ===
+supplier.name           = Summit Coolants
+supplier.tin            = 97-2197935
+supplier.remit_acct     = ****3803
+doc.type                = INVOICE
+doc.number              = SUM-2229
+doc.date                = 2026-11-12
+doc.currency            = USD
+doc.customer_po         = PO-24110
+doc.bill_to             = Harborline Logistics
+line[1].desc           = Air filter, heavy duty
+line[1].qty            = 10
+line[1].unit_price     = 31.75
+line[2].desc           = Alternator 24V
+line[2].qty            = 40
+line[2].unit_price     = 412.00
+amt.subtotal            = 16797.50
+amt.tax                 = 1049.84
+amt.total               = 17847.34
+=== END ===

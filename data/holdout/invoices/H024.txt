@@ -1,0 +1,5 @@
+# export from vendor billing system; invoice header values repeat on each line row
+vendor,tax_id,invoice_number,invoice_date,po_number,item,quantity,unit_price,subtotal,tax,total,remit_account
+"Granite Brake Works",85-5667265,GRA-9897,2026/10/31,PO-24025,"Air filter, heavy duty",34,31.75,7019.10,438.69,7457.79,xxxx1106
+"Granite Brake Works",85-5667265,GRA-9897,2026/10/31,PO-24025,"Battery, group 31",33,176.00,7019.10,438.69,7457.79,xxxx1106
+"Granite Brake Works",85-5667265,GRA-9897,2026/10/31,PO-24025,"Wiper blade 24in",14,9.40,7019.10,438.69,7457.79,xxxx1106

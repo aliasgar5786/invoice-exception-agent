@@ -1,0 +1,14 @@
+From: billing@lakeshore.example
+Subject: invoice LAK-9920
+
+Hi Harborline AP team,
+
+Please find our invoice LAK-9920 dated October 28, 2026 below. This is against our PO PO-24131.
+
+  8 x Tire 295/75R22.5 @ $389.00
+
+That comes to $3,112.00 before tax, $194.50 sales tax, so $3,306.50 total due.
+Please pay to account ****3045 as usual. Our EIN is 68-9996414.
+
+Thanks,
+Lakeshore Mirrors billing

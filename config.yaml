@@ -1,0 +1,8 @@
+# APDesk rules. Finance owns these numbers; changing one is a reviewed change, logged in the audit trail.
+price_tolerance_pct: 2        # unit price may differ from the PO by this much
+math_tolerance: 0.05          # dollars: rounding allowed between line items + tax and the total
+required_fields: [vendor_name, invoice_no, invoice_date, lines, tax, total]
+decisions:
+  hold_for_fraud_review: [BANK_CHANGED, UNKNOWN_VENDOR]   # never paid without a call-back to a known contact
+  route_to_ap_clerk: [PRICE_MISMATCH, QTY_OVER_RECEIPT, DUPLICATE, MATH_ERROR, MISSING_PO, EXTRACTION_INCOMPLETE]
+auto_approve_max_total: 25000   # above this a person approves even a clean invoice

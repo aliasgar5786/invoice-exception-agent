@@ -1,0 +1,14 @@
+From: billing@quarry.example
+Subject: invoice QUA-3399
+
+Hi Harborline AP team,
+
+Please find our invoice QUA-3399 dated October 19, 2026 below. We didn't get a PO number from your team for this one.
+
+  22 x Fuel filter @ $18.90
+
+That comes to $415.80 before tax, $25.99 sales tax, so $441.79 total due.
+Please pay to account ****3664 as usual. Our EIN is 91-7120868.
+
+Thanks,
+Quarry Road Supply billing

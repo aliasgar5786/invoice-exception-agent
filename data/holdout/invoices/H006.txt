@@ -1,0 +1,17 @@
+=== SUPPLIER PORTAL EXPORT ===
+supplier.name           = Eastgate Electrical
+supplier.tin            = 74-1445199
+supplier.remit_acct     = ****4257
+doc.type                = INVOICE
+doc.number              = EAS-6139
+doc.date                = 2026-11-14
+doc.currency            = USD
+doc.customer_po         = PO-24091
+doc.bill_to             = Harborline Logistics
+line[1].desc           = Coolant, 1 gal
+line[1].qty            = 18
+line[1].unit_price     = 15.46
+amt.subtotal            = 278.28
+amt.tax                 = 17.39
+amt.total               = 295.67
+=== END ===

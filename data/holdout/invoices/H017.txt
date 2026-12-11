@@ -1,0 +1,16 @@
+Pasted from Northfield Parts billing sheet, please key into AP.
+
+Vendor	Northfield Parts
+Vendor Tax ID	34-2166941
+Invoice #	NOR-9444
+Invoice Date	10/26/2026
+PO #	PO-24071
+Bank Acct (last 4)	1750
+
+Line	Item	Qty	Unit Price	Ext Price
+1	Wheel seal kit	30	57.30	1719.00
+2	Tire 295/75R22.5	30	389.00	11670.00
+
+			Subtotal	13389.00
+			Tax	836.81
+			Total	14225.81

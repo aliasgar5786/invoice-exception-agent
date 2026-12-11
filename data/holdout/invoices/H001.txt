@@ -1,0 +1,36 @@
+From: Dana Okafor <dokafor@harborline.example>
+Sent: Nov 7 2026 4:12 PM
+To: ap-invoices@harborline.example
+Subject: FW: RE: Invoice PIO-7824
+
+Forwarding for processing. Receiving confirmed the goods against PO-24060. OK to pay.
+
+Dana
+
+-----Original Message-----
+From: Billing <billing@pioneeralternators.example>
+To: Dana Okafor <dokafor@harborline.example>
+Subject: RE: Invoice PIO-7824
+
+Hi Dana, yes the tax was applied at the standard rate. Full detail repeated below.
+
+> On Nov 7 2026, Dana Okafor wrote:
+> Can you confirm the tax on this one before I send it to AP?
+>
+>> ---- invoice detail ----
+>> Pioneer Alternators
+>> EIN 22-7377459
+>> Inv No. PIO-7824   dated Nov 7 2026
+>> Your PO: PO-24060
+>>
+>> 17 x Tire 295/75R22.5 @ 389.00 = 6,613.00
+>> 7 x Fuel filter @ 18.90 = 132.30
+>> 19 x Wiper blade 24in @ 9.40 = 178.60
+>> 30 x Alternator 24V @ 412.00 = 12,360.00
+>>
+>> Subtotal 19,283.90
+>> Tax      1,205.24
+>> Total    20,489.14 USD
+>>
+>> Pay by ACH to acct ending 5554.
+>> Pioneer Alternators | 555-0107

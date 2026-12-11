@@ -1,0 +1,14 @@
+From: billing@delmar.example
+Subject: invoice DEL-5215
+
+Hi Harborline AP team,
+
+Please find our invoice DEL-5215 dated November 15, 2026 below. This is against our PO PO-24013.
+
+  23 x Tire 295/75R22.5 @ $389.00
+
+That comes to $8,947.00 before tax, $559.19 sales tax, so $9,506.19 total due.
+Please pay to account ****4582 as usual. Our EIN is 13-2571945.
+
+Thanks,
+Delmar Tire Co billing

@@ -1,0 +1,14 @@
+From: billing@oakridge.example
+Subject: invoice OAK-1783
+
+Hi Harborline AP team,
+
+Please find our invoice OAK-1783 dated November 25, 2026 below. This is against our PO PO-24114.
+
+  22 x Hydraulic hose 3/4in @ $22.50
+
+That comes to $495.00 before tax, $30.94 sales tax, so $525.94 total due.
+Please pay to account ****2307 as usual. Our EIN is 39-5855124.
+
+Thanks,
+Oakridge Wipers billing

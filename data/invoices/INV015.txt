@@ -1,0 +1,16 @@
+From: billing@quarry.example
+Subject: invoice QUA-6759
+
+Hi Harborline AP team,
+
+Please find our invoice QUA-6759 dated October 29, 2026 below. This is against our PO PO-24066.
+
+  16 x Hydraulic hose 3/4in @ $22.50
+  25 x Air filter, heavy duty @ $31.75
+  13 x Wiper blade 24in @ $9.40
+
+That comes to $1,275.95 before tax, $79.75 sales tax, so $1,355.70 total due.
+Please pay to account ****3664 as usual. Our EIN is 91-7120868.
+
+Thanks,
+Quarry Road Supply billing

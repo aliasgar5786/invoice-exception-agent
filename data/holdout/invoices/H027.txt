@@ -1,0 +1,21 @@
+Westbrook Industrial                                   INVOICE
+1099 Brindle Ct                     Number   OAK-2341
+Phone 555-0189                        Date     10/05/26
+TIN 67-9861274                          Cust PO  PO-24059
+
+SHIP TO                         BILL TO
+Harborline Logistics            Harborline Logistics
+Dock 4, Wharfside Blvd          AP Dept
+
+Item Description               Quantity      Price          Total
+Tire 295/75R22.5                     35     $389.00     $13,615.00
+LED headlamp assembly                19     $139.00      $2,641.00
+
+                                         Subtotal     $16,256.00
+                                         Tax           $1,016.00
+                                         Balance      $17,272.00
+
+Remit to account ending 6927
+
+________________________________________________________________
+Westbrook Industrial  |  Page 1  |  Printed 2026-10-05

@@ -1,0 +1,17 @@
+# Tidewater Hoses
+
+**Invoice** `TID-3507`  
+**Date:** Oct 11 2026  
+**PO:** PO-24148  
+**Federal Tax ID:** 41-3741438
+
+| Item | Qty | Unit price | Line total |
+|---|---:|---:|---:|
+| Mirror arm, left | 4 | $64.00 | $256.00 |
+| Coolant, 1 gal | 31 | $14.20 | $440.20 |
+
+Subtotal: $696.20  
+Tax: $43.51  
+**Total: $739.71**
+
+_Remit to account ending 8573._ Thanks for choosing Tidewater Hoses!

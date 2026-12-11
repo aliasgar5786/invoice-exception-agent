@@ -1,0 +1,17 @@
+From: billing@fairway.example
+Subject: invoice FAI-9446
+
+Hi Harborline AP team,
+
+Please find our invoice FAI-9446 dated October 09, 2026 below. This is against our PO PO-24078.
+
+  13 x Wheel seal kit @ $57.30
+  39 x Battery, group 31 @ $176.00
+  29 x Coolant, 1 gal @ $14.20
+  33 x Wiper blade 24in @ $9.40
+
+That comes to $8,330.90 before tax, $520.68 sales tax, so $8,851.58 total due.
+Please pay to account ****4611 as usual. Our EIN is 93-8038374.
+
+Thanks,
+Fairway Filters billing

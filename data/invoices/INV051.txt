@@ -1,0 +1,15 @@
+From: billing@keystone.example
+Subject: invoice KEY-9740
+
+Hi Harborline AP team,
+
+Please find our invoice KEY-9740 dated October 06, 2026 below. This is against our PO PO-24143.
+
+  35 x Battery, group 31 @ $176.00
+  7 x Mirror arm, left @ $64.00
+
+That comes to $6,608.00 before tax, $413.00 sales tax, so $7,021.00 total due.
+Please pay to account ****1711 as usual. Our EIN is 54-5437923.
+
+Thanks,
+Keystone Seals billing

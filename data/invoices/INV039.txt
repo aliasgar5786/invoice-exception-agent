@@ -1,0 +1,15 @@
+From: billing@delmar.example
+Subject: invoice DEL-8842
+
+Hi Harborline AP team,
+
+Please find our invoice DEL-8842 dated November 22, 2026 below. This is against our PO PO-24024.
+
+  8 x Wiper blade 24in @ $9.40
+  37 x Hydraulic hose 3/4in @ $22.50
+
+That comes to $907.70 before tax, $56.73 sales tax, so $1,120.57 total due.
+Please pay to account ****4582 as usual. Our EIN is 13-2571945.
+
+Thanks,
+Delmar Tire Co billing

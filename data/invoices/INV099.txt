@@ -1,0 +1,14 @@
+From: billing@eastgate.example
+Subject: invoice EAS-6139
+
+Hi Harborline AP team,
+
+Please find our invoice EAS-6139 dated November 14, 2026 below. This is against our PO PO-24091.
+
+  18 x Coolant, 1 gal @ $15.46
+
+That comes to $278.28 before tax, $17.39 sales tax, so $295.67 total due.
+Please pay to account ****4257 as usual. Our EIN is 74-1445199.
+
+Thanks,
+Eastgate Electrical billing

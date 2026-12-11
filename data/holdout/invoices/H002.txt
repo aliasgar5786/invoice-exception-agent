@@ -1,0 +1,15 @@
+Pasted from Pioneer Alternators billing sheet, please key into AP.
+
+Vendor	Pioneer Alternators
+Vendor Tax ID	22-7377459
+Invoice #	PIO-7293
+Invoice Date	11/25/2026
+PO #	PO-24058
+Bank Acct (last 4)	5554
+
+Line	Item	Qty	Unit Price	Ext Price
+1	Tire 295/75R22.5	25	430.69	10767.25
+
+			Subtotal	10767.25
+			Tax	672.95
+			Total	11440.20

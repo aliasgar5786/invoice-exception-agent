@@ -1,0 +1,6 @@
+# export from vendor billing system; invoice header values repeat on each line row
+vendor,tax_id,invoice_number,invoice_date,po_number,item,quantity,unit_price,subtotal,tax,total,remit_account
+"Juniper Fluids",21-7374122,JUN-1969,2026/11/11,PO-24018,"Mirror arm, left",14,64.00,2811.00,175.69,2986.69,xxxx2465
+"Juniper Fluids",21-7374122,JUN-1969,2026/11/11,PO-24018,"Wheel seal kit",20,57.30,2811.00,175.69,2986.69,xxxx2465
+"Juniper Fluids",21-7374122,JUN-1969,2026/11/11,PO-24018,"Coolant, 1 gal",15,14.20,2811.00,175.69,2986.69,xxxx2465
+"Juniper Fluids",21-7374122,JUN-1969,2026/11/11,PO-24018,"LED headlamp assembly",4,139.00,2811.00,175.69,2986.69,xxxx2465

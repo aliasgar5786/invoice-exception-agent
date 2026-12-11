@@ -1,0 +1,17 @@
+From: billing@juniper.example
+Subject: invoice JUN-1969
+
+Hi Harborline AP team,
+
+Please find our invoice JUN-1969 dated November 11, 2026 below. This is against our PO PO-24018.
+
+  14 x Mirror arm, left @ $64.00
+  20 x Wheel seal kit @ $57.30
+  15 x Coolant, 1 gal @ $14.20
+  4 x LED headlamp assembly @ $139.00
+
+That comes to $2,811.00 before tax, $175.69 sales tax, so $2,986.69 total due.
+Please pay to account ****2465 as usual. Our EIN is 21-7374122.
+
+Thanks,
+Juniper Fluids billing

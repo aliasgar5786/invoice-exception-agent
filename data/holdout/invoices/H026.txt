@@ -1,0 +1,25 @@
+TAX INVOICE
+
+From:  Ironbridge Batteries
+       1062 Osgood Circle
+       Federal Tax ID 29-4612365
+
+To:    Harborline Logistics
+
+Invoice Ref ........ IRO-4920
+Issue Date ......... 12-Nov-2026
+Order Ref (PO) ..... PO-24126
+Due ................ 30 days from issue
+
+Qty | Item | Rate | Amount
+28 | Battery, group 31 | 176.00 | 4,928.00
+21 | Tire 295/75R22.5 | 389.00 | 8,169.00
+15 | Coolant, 1 gal | 14.20 | 213.00
+34 | Fuel filter | 18.90 | 642.60
+
+Net:    $13,952.60
+Tax:    $872.04
+Gross:  $14,824.64
+
+Bank details: Remit to account ending ...6514
+Late payments subject to 1.5% monthly service charge.

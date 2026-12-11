@@ -1,0 +1,13 @@
+[Text message forwarded to ap@harborline.example]
+From: 555-0103 (Juniper Fluids)
+
+Inv JUN-1637 11/21/26
+PO PO-24105
+Hydraulic hose 3/4in x21 @22.50
+LED headlamp assembly x33 @166.19
+Brake pad set x9 @84.00
+Fuel filter x8 @18.90
+sub 6863.97 tax 429.00 TOTAL 7292.97
+EIN 21-7374122
+pay to acct ending 2584
+thanks!

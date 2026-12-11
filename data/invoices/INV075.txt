@@ -1,0 +1,17 @@
+From: billing@keystone.example
+Subject: invoice KEY-8710
+
+Hi Harborline AP team,
+
+Please find our invoice KEY-8710 dated October 19, 2026 below. This is against our PO PO-24093.
+
+  17 x Wheel seal kit @ $57.30
+  14 x Brake pad set @ $84.00
+  16 x Fuel filter @ $18.90
+  7 x Hydraulic hose 3/4in @ $22.50
+
+That comes to $2,610.00 before tax, $163.12 sales tax, so $2,773.12 total due.
+Please pay to account ****1711 as usual. Our EIN is 54-5437923.
+
+Thanks,
+Keystone Seals billing

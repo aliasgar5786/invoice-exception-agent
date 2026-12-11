@@ -1,0 +1,17 @@
+# Cobalt Hydraulics
+
+**Invoice** `COB-3587`  
+**Date:** Oct 27 2026  
+**PO:** PO-24011  
+**Federal Tax ID:** 23-2458591
+
+| Item | Qty | Unit price | Line total |
+|---|---:|---:|---:|
+| Wiper blade 24in | 33 | $9.40 | $310.20 |
+| Battery, group 31 | 15 | $176.00 | $2,640.00 |
+
+Subtotal: $2,950.20  
+Tax: $184.39  
+**Total: $3,134.59**
+
+_Remit to account ending 7912._ Thanks for choosing Cobalt Hydraulics!
