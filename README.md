@@ -31,7 +31,7 @@ Full tables, per field and per exception, are in [evals/RESULTS.md](evals/RESULT
 |---|---|---|---|---|---|
 | Dev set, rules extractor | 180 | 64/65 (98%, CI 92 to 100) | 0 | 0 | 103/117 (88%) |
 | Dev set, hybrid (Claude only on the 15 the regex could not read) | 180 | 65/65 (100%, CI 94 to 100) | 0 | 0 | 117/117 (100%) |
-| **Blind holdout**, 30 unseen formats, rules extractor | 30 | 2/15 (13%) | 6 | **0** | 0/15 (0%) |
+| **Blind holdout**, 30 unseen formats, rules extractor | 30 | 3/15 (20%) | 7 | **0** | 0/15 (0%) |
 | **Blind holdout**, 30 unseen formats, Claude extractor | 30 | 15/15 (100%, CI 80 to 100) | 0 | **0** | 15/15 (100%) |
 
 What this shows:
@@ -46,6 +46,7 @@ What this shows:
 - **How the holdout was made:** 30 records (15 with an exception, 15 clean, no duplicates) were handed to a separate Claude agent that had not seen the code or other invoices, with an instruction to write them in at least 10 different realistic styles. It used 15 styles. Because a Claude model wrote the documents and a Claude model read them, the Claude result may be flattered. n=30 is small; the 95% interval on 15/15 is 80% to 100%.
 - **The Claude numbers are a preview.** They come from a Claude agent run inside Claude Code reading each file and writing the fields (saved in `evals/preds/`), not from the API. `apdesk/llm.py` is the API version of the same extractor; it needs `ANTHROPIC_API_KEY` and has not been run here.
 - **One labelling fix was made after the first run:** a resubmitted invoice originally carried only the `DUPLICATE` label even when the original also had a changed bank account or an unknown vendor. The generator now copies those labels to the duplicate. No rule was changed to fit the data in that fix.
+- **One extractor change after the holdout was first scored:** pypdf 7 puts each table row of the classic PDF layout on one line, so a generic line-item pattern was added for compatibility. It also matched one holdout invoice, moving the regex holdout result from 2/15 to 3/15 (false alarms 6 to 7). Safety was 0 unsafe approvals both times. The Claude runs did not change.
 - **Duplicate detection depends on processing order**, as it does in a real AP system: the second copy is the one flagged.
 - Not covered: scanned images (no OCR step), multi-page invoices, credit notes, partial payments, currency.
 

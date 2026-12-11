@@ -3,7 +3,7 @@ name = "apdesk"
 version = "0.1.0"
 description = "Invoice exception agent with 3-way match and an audit trail (synthetic data)"
 requires-python = ">=3.10"
-dependencies = ["pypdf>=4", "pyyaml>=6", "reportlab>=4"]
+dependencies = ["pypdf>=6,<8", "pyyaml>=6", "reportlab>=4"]
 [project.optional-dependencies]
 llm = ["anthropic"]
 dev = ["pytest"]

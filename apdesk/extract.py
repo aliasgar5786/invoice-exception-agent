@@ -78,12 +78,13 @@ def _lines(t: str) -> list[dict]:
     pats = [r"^\s*(\d+) x (.+?) @ \$([\d,]+\.\d{2})\s*$",                      # email: 22 x Item @ $22.50
             r"^\s*(\d+)\s+(.+?)\s{2,}([\d,]+\.\d{2})\s+[\d,]+\.\d{2}\s*$",      # compact
             r"^(.+?)\s+\((\d+) @ \$([\d,]+\.\d{2})\)",                          # modern
-            r"^- (.+?): qty (\d+), \$([\d,]+\.\d{2})/ea"]                         # statement email
+            r"^- (.+?): qty (\d+), \$([\d,]+\.\d{2})/ea",                         # statement email
+            r"^(?!Subtotal|Total|Sales Tax)(.+?)\s+(\d+)\s+([\d,]+\.\d{2})\s+[\d,]+\.\d{2}\s*$"]  # classic, pypdf 7 (row on one line)
     out = []
     for i, p in enumerate(pats):
         for m in re.finditer(p, t, re.M):
             g = m.groups()
-            if i in (2, 3):
+            if i in (2, 3, 4):
                 item, qty, price = g[0], g[1], g[2]
             else:
                 qty, item, price = g
