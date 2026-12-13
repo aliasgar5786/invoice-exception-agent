@@ -1,5 +1,12 @@
 # APDesk: an invoice exception agent with an audit trail
 
+## Results in plain English
+
+- **Headline:** on 30 invoices in formats it had never seen, the agent caught **15 of 15** problem invoices and approved all 15 clean ones, with **zero** bad invoices paid.
+- **What it means:** the AI reads the messy document, fixed rules decide what gets paid, so the safety logic never depends on the model.
+- **Compared with:** a rules-only reader caught 3 of 15 on those new formats, but still paid nothing wrong: everything it could not read went to a person.
+- **Caveat:** synthetic invoices; the Claude reader is a preview run.
+
 APDesk reads supplier invoices (PDFs and emails), checks each one against the vendor master, the purchase order and the goods receipt, and decides one of three things:
 
 - **AUTO_APPROVE**: clean, under the approval limit.
